@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>State Social Studies Standards Map (K–12)</title>
+<meta name="description" content="Explore K–12 social studies standards across all 50 U.S. states and DC: what each state requires, what is distinctive, and what it shares with other states.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#panel">Skip to state details</a>
+<a class="skip" href="#controls">Skip to map controls</a>
+
+<header class="top">
+  <div class="brand">
+    <h1>State Social Studies Standards <span class="k12">K–12</span></h1>
+    <p class="sub">50 states and DC · data checked 4 December 2026 · <span class="appver" id="appVer">v1.0.0</span></p>
+  </div>
+  <nav class="actions" aria-label="Views">
+    <button type="button" id="btnTable" class="btn">Table view</button>
+    <button type="button" id="btnAbout" class="btn">About &amp; versions</button>
+  </nav>
+</header>
+
+<main class="layout">
+  <section class="mapcol" aria-label="Map">
+    <div class="controls" id="controls">
+      <label for="layerPick">Colour the map by</label>
+      <select id="layerPick"></select>
+      <label for="statePick">Choose a state</label>
+      <select id="statePick"><option value="">— Select —</option></select>
+    </div>
+    <div class="mapwrap" id="map">
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <div class="legend" id="legend" aria-live="off"></div>
+  </section>
+
+  <aside class="panel" id="panel" aria-label="State details" tabindex="-1">
+    <div id="panel-body">
+      <div class="intro">
+        <h2 id="panel-title" tabindex="-1">Pick a state</h2>
+        <p>Click a state on the map, or choose one from the list, to see:</p>
+        <ul class="bul">
+          <li>its current social studies standards, with a link to the official document</li>
+          <li>what stands out about it compared with other states</li>
+          <li>what it has in common with other states</li>
+        </ul>
+        <p>Use <strong>Colour the map by</strong> to compare one topic across the country. Select a legend entry to highlight those states.</p>
+        <p class="muted small">Standards and laws change often. Each detail links to its source so you can check it.</p>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<div id="live" class="sr-only" aria-live="polite" role="status"></div>
+
+<dialog id="tableDlg" aria-labelledby="tableH">
+  <div class="dlg-head"><h2 id="tableH" tabindex="-1">All states at a glance</h2><button type="button" class="btn" data-close="tableDlg">Close</button></div>
+  <div class="tablewrap"><table id="allTable" class="all"><caption class="sr-only">Social studies standards and related requirements for each state and DC</caption></table></div>
+</dialog>
+
+<dialog id="aboutDlg" aria-labelledby="aboutH">
+  <div class="dlg-head"><h2 id="aboutH" tabindex="-1">About this map</h2><button type="button" class="btn" data-close="aboutDlg">Close</button></div>
+  <div class="about">
+    <p>This map brings together K–12 social studies standards and related requirements for all 50 states and the District of Columbia. Teachers, curriculum teams and students can use it to see what their state asks for, and how it compares with others.</p>
+    <h3>How “stands out” and “shares” are worked out</h3>
+    <p>For each topic on the map, a state’s position is compared with every other state. If five or fewer places share it, it is listed under <em>What stands out</em>. If more share it, it is listed under <em>What it shares with other states</em>, with the full list of those states. Short notes written from each state’s own documents are also shown under <em>What stands out</em>.</p>
+    <h3>Things to know about the data</h3>
+    <ul class="bul">
+      <li>States update standards and laws often, and several are mid-revision (for example Oklahoma, Kentucky, Texas, Tennessee and Wyoming). Always check the official page linked in each state panel.</li>
+      <li>Grey on a topic usually means <em>not identified in our sources</em>, not that it never happens in that state’s schools.</li>
+      <li>The civics course and test layers use a 2024 national review; a few states have changed since.</li>
+      <li>Where we could not confirm a date or status, the app says so rather than guessing.</li>
+      <li>This is a reference tool, not legal or official guidance.</li>
+    </ul>
+    <h3>Versions</h3>
+    <p>The app has its own version and each data layer has its own version. A layer’s version goes up whenever its data or how states are grouped changes.</p>
+    <div class="tablewrap"><table class="ver-table">
+      <caption class="sr-only">App and data layer versions</caption>
+      <thead><tr><th scope="col">Part</th><th scope="col">Version</th><th scope="col">Source</th><th scope="col">Notes</th></tr></thead>
+      <tbody id="verBody"></tbody>
+    </table></div>
+    <h3>Accessibility</h3>
+    <p>The map can be used with a keyboard (Tab between states, Enter to choose). Small eastern states also have labelled boxes. Every map colour is repeated in text, in the state panel and in the table view, so colour is never the only way information is shown. Please report any barriers so they can be fixed.</p>
+  </div>
+</dialog>
+
+<div class="credit">Created by Jason Sawle</div>
+
+<script src="data/map.js"></script>
+<script src="data/states.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
