@@ -10,3 +10,7 @@ An interactive map of K–12 social studies standards for all 50 U.S. states and
 Versioning: bump a layer's version whenever its data or grouping changes, and bump `APP_VERSION` on every release.
 
 Created by Jason Sawle.
+
+## Lab: MapMaker map links (v1.1.0-lab)
+
+`/lab/` is a test copy that adds a **MapMaker maps for this state's standards** section for five pilot states (CA, MA, MS, NC, WA). Each link points a specific standard code at a public National Geographic MapMaker web map, opened in the MapMaker app. Alignments live in `data/mapmaker.js` (model "MapMaker alignments", v1.0); the main app is unchanged.
