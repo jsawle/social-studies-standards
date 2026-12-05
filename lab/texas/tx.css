@@ -1,0 +1,21 @@
+.labbar { flex: 1 0 100%; order: -1; margin: -.9rem -1.25rem 0; padding: .5rem 1rem; background: #fff4cc; border-bottom: 1px solid #c9a400; color: #1a1a1a; font-size: .92rem; }
+.labbar a { color: #00449e; }
+.txmap { width: 100%; height: auto; display: block; overflow: hidden; }
+.dist { stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: round; cursor: pointer; }
+.dist:hover { stroke: #1b1f24; stroke-width: 2; }
+.dist:focus { outline: none; }
+.dist.out { cursor: default; }
+.dist.out:hover { stroke: #ffffff; stroke-width: 1.2; }
+.dist.dim { opacity: .25; }
+.county { fill: none; stroke: #102a43; stroke-width: 2.4; stroke-dasharray: 6 4; pointer-events: none; }
+.dlab { font-size: 11px; font-weight: 700; text-anchor: middle; pointer-events: none; paint-order: stroke; stroke-width: 3px; stroke-linejoin: round; }
+.ring { fill: none; pointer-events: none; stroke-linejoin: round; }
+.r-sel { stroke: #000; stroke-width: 3.4; }
+.r-focus { stroke: #e2b100; stroke-width: 4.2; }
+.status { display: inline-block; font-size: .8rem; font-weight: 700; padding: .05rem .5rem; border-radius: 999px; border: 1px solid #8a94a0; background: #f1f4f8; }
+.band h4 { margin: .6rem 0 .2rem; font-size: .98rem; }
+.band ul { margin: .1rem 0 .3rem; padding-left: 1.2rem; }
+.band .lbl { font-size: .82rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+.state { border-top: 4px solid #0b5fa5; }
+.mat { border-top: 4px solid #0b7a3e; }
+.tip strong { display: block; }
