@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAB – Texas District Social Studies Materials (Bexar County pilot)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="tx.css">
+</head>
+<body>
+<a class="skip" href="#panel">Skip to district details</a>
+<a class="skip" href="#controls">Skip to map controls</a>
+
+<header class="top">
+  <p class="labbar"><strong>Lab version.</strong> Pilot: social studies materials in Bexar County school districts. <a href="../../">Go to the main app</a>.</p>
+  <div class="brand">
+    <h1>Texas District Social Studies Materials <span class="k12">Bexar County pilot</span></h1>
+    <p class="sub">15 Bexar County districts · checked <span id="checked"></span> · <span class="appver" id="appVer"></span></p>
+  </div>
+  <nav class="actions" aria-label="Views">
+    <button type="button" id="btnTable" class="btn">Table view</button>
+    <button type="button" id="btnAbout" class="btn">About &amp; versions</button>
+  </nav>
+</header>
+
+<main class="layout">
+  <section class="mapcol" aria-label="Map">
+    <div class="controls" id="controls">
+      <label for="layerPick">Colour the map by</label>
+      <select id="layerPick"></select>
+      <label for="distPick">Choose a district</label>
+      <select id="distPick"><option value="">— Select —</option></select>
+    </div>
+    <div class="mapwrap" id="map"><div class="tip" id="tip" hidden></div></div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <aside class="panel" id="panel" aria-label="District details" tabindex="-1">
+    <div id="panel-body"></div>
+  </aside>
+</main>
+
+<div id="live" class="sr-only" aria-live="polite"></div>
+
+<dialog id="tableDlg" aria-labelledby="tableDlg-h">
+  <div class="dlg-head"><h2 id="tableDlg-h" tabindex="-1">All pilot districts</h2><button type="button" class="btn" data-close="tableDlg">Close</button></div>
+  <div class="tablewrap"><table class="all" id="allTable"><caption class="sr-only">Social studies materials by district and grade band</caption></table></div>
+</dialog>
+
+<dialog id="aboutDlg" aria-labelledby="aboutDlg-h">
+  <div class="dlg-head"><h2 id="aboutDlg-h" tabindex="-1">About this lab and versions</h2><button type="button" class="btn" data-close="aboutDlg">Close</button></div>
+  <div class="about">
+    <p>This pilot shows which social studies materials school districts in Bexar County (San Antonio) say they use, by grade band. Every entry comes from a district's own public document, linked in its panel. Where no public copy was found, the map says so rather than guessing.</p>
+    <p>The main source is the annual state form each district board approves, the Certification of Provision of Instructional Materials. "Core" means full-subject materials; "supplemental" means materials used alongside them. A listed product may not be used in every classroom.</p>
+    <h3>Versions</h3>
+    <table class="ver-table"><thead><tr><th scope="col">Part</th><th scope="col">Version</th><th scope="col">Source</th><th scope="col">Notes</th></tr></thead><tbody id="verBody"></tbody></table>
+  </div>
+</dialog>
+
+<footer class="credit">Created by Jason Sawle</footer>
+
+<script src="txmap.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

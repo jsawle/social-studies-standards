@@ -14,3 +14,7 @@ Created by Jason Sawle.
 ## Lab: MapMaker map links (v1.1.0-lab)
 
 `/lab/` is a test copy that adds a **MapMaker maps for this state's standards** section for five pilot states (CA, MA, MS, NC, WA). Each link points a specific standard code at a public National Geographic MapMaker web map, opened in the MapMaker app. Alignments live in `data/mapmaker.js` (model "MapMaker alignments", v1.0); the main app is unchanged.
+
+## Lab: Texas district social studies materials (v0.1.0-lab)
+
+`/lab/texas/` maps which social studies materials school districts in Bexar County (San Antonio) say they use for K–5, 6–8 and 9–12. Entries come only from each district's own public documents, mainly the annual Certification of Provision of Instructional Materials its board approves; districts with no public copy are shown as "Not found yet". Boundaries: TEA / Texas Legislative Council School Districts 2026 (2025–26 school year), simplified. Data model "District social studies materials" v1.0 in `lab/texas/data.js`.
